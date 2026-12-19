@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2607618,
       "digest": null,
-      "download_count": 28112,
+      "download_count": 28113,
       "created_at": "2021-09-25T01:07:07Z",
       "updated_at": "2021-09-25T01:07:11Z",
       "browser_download_url": "https://github.com/macvim-dev/macvim/releases/download/snapshot-172/171_to_172.delta"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 24001847,
       "digest": null,
-      "download_count": 101967,
+      "download_count": 101968,
       "created_at": "2021-09-25T01:07:11Z",
       "updated_at": "2021-09-25T01:07:24Z",
       "browser_download_url": "https://github.com/macvim-dev/macvim/releases/download/snapshot-172/MacVim.dmg"
